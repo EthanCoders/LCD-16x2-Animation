@@ -38,7 +38,7 @@ void setup() {
 }
 
 void loop() {
-  scrollText("HELLO WORLD! ");
+  scrollText("PUTANG INA MO! ");
 }
 
 void sendByte(uint8_t data, bool isData) {
